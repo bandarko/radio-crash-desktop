@@ -1,30 +1,28 @@
 # Radio Crash Desktop - Windows x64
 
-Verzija 1.4.1 · Namijenjeno za Windows 10/11, 64-bitni x64 sustav.
+Version 1.4.1 · For Windows 10/11, 64-bit x64 systems.
 
-1. Raspakirajte cijeli ZIP u vlastitu mapu, primjerice Documents/Radio Crash Desktop.
-2. Pokrenite **RadioCrashDesktop.exe** i pritisnite Power ili Play.
+1. Extract the whole ZIP into its own folder, for example Documents/Radio Crash Desktop.
+2. Run **RadioCrashDesktop.exe** and press Power or Play.
 
-Paket je prenosiv i nema instalacijski program. Postavke se spremaju u korisnički AppData direktorij. Internet je potreban za reprodukciju. Nisu priloženi vanjski dekoderi.
+The package is portable and has no installer. Settings are saved in the user's AppData directory. An internet connection is required for playback. No external decoders are included.
 
-Ovo izdanje nije Authenticode potpisano. Windows može prikazati upozorenje o nepoznatom izdavaču. Preuzimajte samo s Radio Crash weba ili službenog GitHub repozitorija i po potrebi usporedite SHA-256 datoteke paketa. Reprodukcija na Windows 10/11 nije ručno provjerena; nemojte tumačiti uspješan build kao provjeru zvuka ili hardvera.
+This release is not Authenticode signed. Windows may warn about an unknown publisher. Download only from the Radio Crash website or the official GitHub repository and, if needed, compare the SHA-256 of the package file. Playback on Windows 10/11 has not been manually verified; do not read a successful build as a check of sound or hardware.
 
-Kliknite postojeći **POWER** gumb: **OFF** zaustavlja radio i ostavlja aplikaciju otvorenom, a **EXIT** potpuno zatvara aplikaciju. U standby stanju isti izbornik nudi **ON / EXIT**. Možete izaći i tipkama **Alt+F4**. Minimiziranje ostavlja radio aktivnim.
+Click the existing **POWER** button: **OFF** stops the radio and leaves the application open, and **EXIT** closes the application completely. In standby the same menu offers **ON / EXIT**. You can also exit with **Alt+F4**. Minimizing leaves the radio playing.
 
-Glavni receiver nema Windows naslovnu traku ni vanjski okvir. Za pomicanje povucite gornji aluminijski dio, a za veličinu koristite desni ili donji rub te donji desni kut kućišta. Isključena je dodatna Windows sjena koja uvodi mali pomak početka sadržaja. Manifest za Per-Monitor V2 DPI i zajedničke klik koordinate ostaju uključeni. Ručna potvrda na starom HP-u i novijem NVIDIA sustavu još je potrebna.
+The main receiver has no Windows title bar or outer border. Drag the upper aluminium part to move it, and use the right or bottom edge and the bottom right corner of the chassis to resize it. The extra Windows shadow that shifts the content origin is switched off. The Per-Monitor V2 DPI manifest and the shared click coordinates stay enabled. Manual confirmation on the old HP and a newer NVIDIA system is still needed.
 
-Za minimiziranje kliknite desnom tipkom na gornji dio kućišta i odaberite **Minimize to tray · L/R meters**. Klik na L/R instrumente u notification area vraća prozor; Windows ih može smjestiti u izbornik skrivenih ikona. Ctrl+M standardno minimizira u taskbar; Settings → Minimize to tray uključuje minimiziranje u tray.
+To minimize, right-click the upper part of the chassis and choose **Minimize to tray · L/R meters**. Clicking the L/R meters in the notification area restores the window; Windows may place them in the hidden icons menu. Ctrl+M minimizes to the taskbar as usual; Settings → Minimize to tray makes it minimize to the tray.
 
-Kratke upute i release notes su u `PROCITAJ-ME.txt`. Obavezne licence i izvorne poveznice objedinjene su u `LICENSES.txt`.
+Short instructions and release notes are in `PROCITAJ-ME.txt`. Required licenses and source links are collected in `LICENSES.txt`.
 
-English: Extract the entire ZIP and run RadioCrashDesktop.exe. No installer is required. This executable is unsigned and Windows may warn about an unknown publisher. Windows 10/11 playback has not been manually verified. Click POWER for OFF (standby) or EXIT (close app), or ON / EXIT when in standby. The receiver has no Windows title bar or outer border. Drag the upper chassis to move it, use its rim/corner to resize, and press Alt+F4 to exit. Right-click the upper chassis to minimize to live L/R notification-area meters; click the meters to restore.
+## Updates
 
-## Ažuriranja
+Users of version 1.0.0 need one manual installation of 1.1.0. From 1.1.0 the player checks for new stable releases automatically. The check is also available in Settings and in the tray menu. To minimize, left-click the upper-left screw of the chassis.
 
-Za korisnike verzije 1.0.0 potrebna je jedna ručna instalacija 1.1.0. Od 1.1.0 player automatski provjerava nova stabilna izdanja. Provjera je dostupna i u Settings te tray izborniku. Za minimiziranje kliknite lijevom tipkom na lijevi gornji vijak kućišta.
+## Analog skin
 
-## Analogni skin
+Settings > Receiver skin offers Analog VU - Silver Aluminium and Analog VU - Ivory Glass with a straight scale. The black VFD remains the default skin. The analog VU has a fixed classical response and a scale up to +3; only its own level setting can be changed. Digital settings are preserved separately. The ZIP contains the EXE, PROCITAJ-ME.txt and LICENSES.txt.
 
-Settings > Receiver skin nudi Analog VU - Silver Aluminium i Analog VU - Ivory Glass s ravnom skalom. Crni VFD ostaje zadani skin. Analogni VU ima fiksni klasični odziv i skalu do +3; mijenja se samo vlastita level postavka. Digitalne postavke ostaju sačuvane. ZIP sadrži EXE, PROCITAJ-ME.txt i LICENSES.txt.
-
-U 1.4.1 pomicanje kućišta koristi izravno praćenje fizičkog položaja miša kako bi se izbjeglo zaustavljanje animacije u sistemskoj petlji pomicanja. Ovaj popravak još čeka provjeru tijekom povlačenja na stvarnom Windows računalu.
+In 1.4.1, moving the chassis follows the physical mouse position directly, to avoid the animation stopping in the system move loop. This fix still awaits verification while dragging on a real Windows computer.
